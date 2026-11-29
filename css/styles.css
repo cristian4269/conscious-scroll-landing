@@ -47,7 +47,7 @@ a { color: inherit; }
 .icon { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* Type */
-h1 { font: 400 clamp(3rem, 8vw, 6rem) / 0.98 var(--serif); letter-spacing: -0.03em; }
+h1 { font: 400 clamp(2.75rem, 8vw, 6rem) / 0.98 var(--serif); letter-spacing: -0.03em; }
 h1 em { color: var(--amber); font-style: italic; }
 h2 { margin-top: 14px; font: 400 clamp(2.1rem, 4.6vw, 3.75rem) / 1.05 var(--serif); letter-spacing: -0.02em; }
 h3 { font: 700 1.125rem / 1.3 var(--sans); }
@@ -84,7 +84,7 @@ h3 { font: 700 1.125rem / 1.3 var(--sans); }
 .site-footer .brand { font-size: 1.125rem; }
 
 /* Home: hero band */
-.hero { padding-block: clamp(24px, 4vw, 56px) clamp(48px, 6vw, 88px); }
+.hero { padding-block: clamp(24px, 4vw, 56px) clamp(96px, 10vw, 136px); background-image: radial-gradient(60% 70% at 85% 15%, rgba(207, 232, 217, 0.14), transparent 70%); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
 .hero-copy { display: grid; justify-items: start; gap: 20px; }
 .audience-line { color: var(--mint); font-size: 1.125rem; font-weight: 700; }
@@ -98,12 +98,14 @@ h3 { font: 700 1.125rem / 1.3 var(--sans); }
 .hero-visual { position: relative; z-index: 2; display: grid; justify-items: center; gap: 16px; margin-bottom: calc(-1 * var(--overlap)); padding-top: 8px; }
 .orb { position: absolute; top: 72px; left: 50%; width: min(420px, 95%); aspect-ratio: 1; border-radius: 50%; background: var(--mint); transform: translateX(-50%); }
 .ring { position: absolute; bottom: 4px; right: 0; width: 120px; aspect-ratio: 1; border: 18px solid var(--amber); border-radius: 50%; }
-.phone { position: relative; display: flex; flex-direction: column; gap: 14px; width: min(100%, 300px); padding: 18px 20px 14px; border: 2px solid var(--ink); border-radius: 36px; background: var(--paper); box-shadow: 10px 10px 0 var(--ink); color: var(--ink); }
+.phone { position: relative; display: flex; flex-direction: column; gap: 14px; width: min(100%, 320px); padding: 18px 20px 14px; border: 2px solid var(--ink); border-radius: 36px; background: var(--paper); box-shadow: 10px 10px 0 var(--ink); color: var(--ink); }
 .phone-status { display: flex; justify-content: space-between; font-size: 0.75rem; font-weight: 700; }
 .phone-greeting { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
 .mini-mark { color: var(--ink); font-weight: 800; }
 .phone-heading { font: 400 1.5rem / 1.15 var(--serif); }
-.time-circle { display: grid; place-items: center; width: 160px; height: 160px; margin: 4px auto; border-radius: 50%; background: conic-gradient(var(--forest) 0 72%, var(--mint) 0); }
+.time-circle { display: grid; place-items: center; width: 160px; height: 160px; margin: 4px auto; border-radius: 50%; background: conic-gradient(var(--forest) 0 var(--arc), var(--mint) 0); animation: arc-fill 1.6s ease-out both; }
+@property --arc { syntax: "<percentage>"; inherits: false; initial-value: 72%; }
+@keyframes arc-fill { from { --arc: 0%; } to { --arc: 72%; } }
 .time-circle > div { display: grid; place-content: center; width: 130px; height: 130px; border-radius: 50%; background: var(--paper); text-align: center; }
 .time-number { display: block; font: 400 3.25rem / 1 var(--serif); }
 .time-label, .phone-label { display: block; color: var(--muted); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
@@ -115,6 +117,20 @@ h3 { font: 700 1.125rem / 1.3 var(--sans); }
 .home-bar { width: 96px; height: 4px; margin: 4px auto 0; border-radius: 2px; background: var(--ink); }
 .visual-caption { position: relative; z-index: 1; display: flex; justify-content: space-between; gap: 16px; width: min(100%, 360px); color: var(--on-forest); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
 .visual-caption span:first-child { font: italic 400 1.125rem / 1.2 var(--serif); letter-spacing: 0; text-transform: none; }
+
+/* Home: floating reminder card on the illustrative phone */
+.reminder-card { position: absolute; top: 215px; right: -8px; z-index: 3; display: flex; align-items: center; gap: 12px; width: 205px; padding: 12px 14px; border: 2px solid var(--ink); border-radius: 16px; background: var(--amber); box-shadow: 5px 5px 0 var(--ink); color: var(--ink); }
+.reminder-card strong { display: block; font-size: 0.9375rem; line-height: 1.3; }
+.reminder-card .phone-label { color: var(--ink); }
+.rc-icon { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--forest); color: var(--amber); }
+
+/* Home: at-a-glance card overlapping the hero edge */
+.glance { position: relative; z-index: 3; margin-top: calc(-1 * clamp(48px, 6vw, 72px)); }
+.glance-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; overflow: hidden; border: 2px solid var(--ink); border-radius: var(--block); background: var(--paper); box-shadow: 8px 8px 0 var(--ink); }
+.glance-grid > div { padding: 20px 24px; border-left: 2px solid var(--ink); }
+.glance-grid > div:first-child { border-left: 0; }
+.glance-grid dt { color: var(--green); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.glance-grid dd { margin: 6px 0 0; font-weight: 600; line-height: 1.4; }
 
 /* Home: ideas (bento blocks), path, evidence, CTA band */
 .ideas { padding-block: calc(var(--overlap) + clamp(40px, 6vw, 88px)) clamp(48px, 7vw, 96px); }
@@ -148,8 +164,9 @@ h3 { font: 700 1.125rem / 1.3 var(--sans); }
 .evidence-card p:not(.status-tag) { max-width: 40em; color: var(--muted); }
 .evidence-card strong { color: var(--ink); }
 .status-tag { padding: 4px 12px; border: 1.5px solid var(--ink); border-radius: 99px; background: var(--amber-soft); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-.cta-band { background: var(--amber); }
-.cta-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; padding-block: clamp(48px, 7vw, 88px); }
+.cta-band { position: relative; overflow: hidden; background: var(--amber); }
+.cta-band::after { content: ""; position: absolute; right: -90px; bottom: -130px; width: 340px; aspect-ratio: 1; border-radius: 50%; background: var(--forest); opacity: 0.12; }
+.cta-inner { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; padding-block: clamp(48px, 7vw, 88px); }
 .cta-inner h2 { max-width: 14em; }
 .cta-inner p:not(.eyebrow) { max-width: 30em; margin-top: 12px; }
 .cta-band .button:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
@@ -267,5 +284,27 @@ dialog .button { margin-top: 20px; }
   .path::before { top: 32px; bottom: 32px; left: 31px; right: auto; width: 2px; height: auto; }
   .path li { min-height: 64px; padding: 4px 0 0 88px; }
   .site-header nav { order: 3; width: 100%; }
-  .hero { padding-bottom: 56px; }
+  .hero { padding-bottom: 96px; }
+  .hero-actions { order: 5; }
+  .problem-line { order: 6; }
+  .concept-note { order: 7; }
+  .reminder-card { position: relative; top: auto; right: auto; width: min(100%, 320px); margin-top: -6px; }
+  .glance-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .glance-grid > div:nth-child(odd) { border-left: 0; }
+  .glance-grid > div:nth-child(n + 3) { border-top: 2px solid var(--ink); }
+}
+
+@media (max-width: 600px) {
+  .site-header { gap: 2px 12px; padding-block: 12px; }
+  .site-header nav { gap: 0 16px; }
+  .brand { font-size: 1.1rem; }
+  .brand-mark { width: 34px; height: 34px; }
+  .site-header .button.small { min-height: 44px; padding: 0.4rem 0.9rem; font-size: 0.875rem; }
+  .site-header .button.small .icon { display: none; }
+}
+
+@media (max-width: 520px) {
+  .glance-grid { grid-template-columns: 1fr; box-shadow: 5px 5px 0 var(--ink); }
+  .glance-grid > div { padding: 16px 20px; border-left: 0; }
+  .glance-grid > div + div { border-top: 2px solid var(--ink); }
 }

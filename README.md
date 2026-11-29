@@ -20,6 +20,8 @@ Plain HTML, CSS and JavaScript. There is no framework, no build step and no thir
 - `js/app.js` runs the session demo and the plan dialog. Nothing is sent or stored.
 - `js/config.js` holds one setting, `feedbackFormUrl`. While it is empty, the page says it cannot send answers anywhere. To turn the feedback button on, add the link to an anonymous `https` form, and make sure the text next to the button in `experience.html` stays true for that form.
 
+Version history is in `CHANGELOG.md`.
+
 To preview locally, run `python -m http.server 8080` in this folder and open http://127.0.0.1:8080/ in a browser.
 
 ## Guideline followed

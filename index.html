@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f6f0">
   <meta name="referrer" content="no-referrer">
+  <meta name="description" content="An app concept for adults aged 18–25 who scroll longer than they meant to. Plan a social-media break, choose what comes next, and preview a stopping reminder.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Conscious Scroll — Make room for what comes next">
   <meta property="og:description" content="An app concept for adults aged 18–25 who scroll longer than they meant to. In development: nothing to download or sign up for.">
   <meta property="og:url" content="https://cristian4269.github.io/conscious-scroll-landing/">
   <meta name="twitter:card" content="summary">
-  <meta name="description" content="An app concept for adults aged 18–25 who scroll longer than they meant to. Plan a social-media break, choose what comes next, and preview a stopping reminder.">
   <title>Conscious Scroll — Make room for what comes next</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
@@ -24,19 +24,20 @@
     <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
     <symbol id="return" viewBox="0 0 24 24"><path d="M9 5 3 11l6 6m-6-6h12a6 6 0 0 1 6 6v2"/></symbol>
     <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
   </svg>
 
-  <header>
-    <div class="site-header wrap">
+  <header class="site-header">
+    <div class="wrap site-header-inner">
       <a class="brand" href="./" aria-label="Conscious Scroll home"><span class="brand-mark" aria-hidden="true"><svg><use href="#pause"/></svg></span><span>conscious<span class="brand-light">scroll</span></span></a>
-      <nav aria-label="Main navigation"><a href="#ideas">The idea</a><a href="experience.html#plans">The plans</a><a href="experience.html#questions">Questions</a></nav>
+      <nav aria-label="Main navigation"><a href="#how">How it works</a><a class="nav-optional" href="#ideas">The idea</a><a href="experience.html#plans">The plans</a><a href="experience.html#questions">Questions</a></nav>
       <a class="button small" href="experience.html">Try the concept <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-grid wrap">
+      <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="pill"><span class="pill-dot" aria-hidden="true"></span>App concept in development</p>
           <h1 id="hero-title">A little scrolling.<br>Then back to <em>living.</em></h1>
@@ -47,10 +48,14 @@
             <a class="button" href="experience.html#demo">Try a planned break <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
             <a class="text-link" href="#how">See how it works <span aria-hidden="true">↓</span></a>
           </div>
-          <p class="concept-note">Try the illustrative demo, then share your view. No download or sign-up.</p>
+          <ul class="trust-row" aria-label="What to expect">
+            <li><svg class="icon" aria-hidden="true"><use href="#check"/></svg>No download or sign-up</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#check"/></svg>Proposed features are labelled</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#check"/></svg>Feedback is optional</li>
+          </ul>
         </div>
         <div class="hero-visual" role="img" aria-label="Illustrative app screen showing a fifteen-minute break to catch up with friends, followed by returning to an assignment">
-          <div class="visual-caption" aria-hidden="true"><span>A break, with a next chapter.</span><span>Illustrative app preview / 03</span></div>
+          <div class="visual-caption" aria-hidden="true"><span>A break, with a next chapter.</span><span>Illustrative app preview</span></div>
           <div class="phone" aria-hidden="true">
             <div class="phone-status"><span>9:41</span><span>••• &nbsp; ▰</span></div>
             <div class="phone-greeting"><span class="mini-mark">Ⅱ</span><span>Your time. Your intention.</span></div>
@@ -76,43 +81,71 @@
     </section>
 
     <section class="ideas wrap" id="ideas" aria-labelledby="ideas-title">
-      <div class="ideas-head">
+      <div class="section-head">
         <p class="eyebrow">A small pause. A different possibility.</p>
         <h2 id="ideas-title">Keep the good.<br>Make space for the rest.</h2>
         <p>For adults aged 18–25 who want more control over scrolling, while keeping the connection and entertainment they enjoy.</p>
       </div>
       <div class="bento">
-        <article class="block block-a"><span class="block-num" aria-hidden="true">01</span><svg class="block-icon" aria-hidden="true"><use href="#people"/></svg><h3>Keep the connection</h3><p>Choose why you’re opening social media. A catch-up with friends can stay a catch-up.</p></article>
-        <article class="block block-b"><span class="block-num" aria-hidden="true">02</span><svg class="block-icon" aria-hidden="true"><use href="#clock"/></svg><h3>Give breaks a finish line</h3><p>Set a duration and meet a stopping reminder, with a deliberate choice if you want more time.</p></article>
-        <article class="block block-c"><svg class="block-icon" aria-hidden="true"><use href="#return"/></svg><h3>Have a next thing in mind</h3><p>Pick what comes after your break, so the reminder connects to your plans for the day.</p></article>
+        <article class="block"><svg class="block-icon" aria-hidden="true"><use href="#people"/></svg><h3>Keep the connection</h3><p>Choose why you’re opening social media. A catch-up with friends can stay a catch-up.</p></article>
+        <article class="block"><svg class="block-icon" aria-hidden="true"><use href="#clock"/></svg><h3>Give breaks a finish line</h3><p>Set a duration and meet a stopping reminder, with a deliberate choice if you want more time.</p></article>
+        <article class="block"><svg class="block-icon" aria-hidden="true"><use href="#return"/></svg><h3>Have a next thing in mind</h3><p>Pick what comes after your break, so the reminder connects to your plans for the day.</p></article>
       </div>
     </section>
 
-    <section class="how wrap" id="how" aria-labelledby="how-title">
-      <p class="eyebrow">How it works.</p>
-      <h2 id="how-title">Three choices.<br>One clear way back.</h2>
-      <ol class="path">
-        <li><strong>Pick a purpose</strong><p>Why are you opening social media? A catch-up, an entertainment break or the news.</p></li>
-        <li><strong>Set a break length</strong><p>Choose 5, 10 or 15 minutes in the demo.</p></li>
-        <li><strong>Name what comes next</strong><p>An assignment, a walk, dinner with a friend… your choice.</p></li>
-      </ol>
-      <p class="how-note">A stopping reminder then brings that plan back into view. This is an illustrative demo: it doesn’t run a real timer or restrict any app.</p>
-    </section>
-
-    <section class="evidence wrap" aria-labelledby="evidence-title">
-      <div class="evidence-card">
-        <p class="status-tag">Under development</p>
-        <h2 id="evidence-title">What we know so far.</h2>
-        <p>Team S will test this concept with adults aged 18–25 and share findings here once they are ready. Until then, this page shows no statistics or quotations.</p>
-        <p><strong>Who we are:</strong> Team S, a student team testing this idea for a university entrepreneurship course. There is no app or product yet.</p>
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">Three moments.<br>One clear way back.</h2>
+          <p>Plan the break, get a stopping reminder, and return to the thing you chose.</p>
+        </div>
+        <ol class="showcase" aria-label="Three screens of the concept, scroll sideways on a phone" tabindex="0">
+          <li>
+            <div class="phone phone-sm" aria-hidden="true">
+              <div class="phone-status"><span>9:41</span><span>••• &nbsp; ▰</span></div>
+              <p class="screen-title">Plan your break</p>
+              <div class="screen-field"><span class="phone-label">Purpose</span><strong>Catch up with friends</strong></div>
+              <div class="screen-field"><span class="phone-label">Length</span><div class="chips-mini"><span class="on">15 min</span><span>10</span><span>5</span></div></div>
+              <div class="screen-field"><span class="phone-label">Return to</span><strong>My assignment</strong></div>
+              <div class="phone-cta">Preview my reminder <svg class="icon" aria-hidden="true"><use href="#check"/></svg></div>
+              <div class="home-bar"></div>
+            </div>
+            <div class="showcase-step"><span class="step-no" aria-hidden="true">1</span><h3>Plan your break</h3><p>Pick a purpose, a length and what comes next.</p></div>
+          </li>
+          <li>
+            <div class="phone phone-sm" aria-hidden="true">
+              <div class="phone-status"><span>9:41</span><span>••• &nbsp; ▰</span></div>
+              <div class="time-circle sm"><div><span class="time-number">15</span><span class="time-label">Minute break</span></div></div>
+              <p class="screen-title">Ready for your next chapter?</p>
+              <p class="screen-note">Next up: My assignment.</p>
+              <div class="phone-cta">Return to My assignment</div>
+              <div class="screen-link">Choose 5 more minutes</div>
+              <div class="home-bar"></div>
+            </div>
+            <div class="showcase-step"><span class="step-no" aria-hidden="true">2</span><h3>Get a stopping reminder</h3><p>A reminder brings your plan back into view, with a deliberate choice to extend.</p></div>
+          </li>
+          <li>
+            <div class="phone phone-sm" aria-hidden="true">
+              <div class="phone-status"><span>9:41</span><span>••• &nbsp; ▰</span></div>
+              <div class="screen-check"><svg class="icon"><use href="#check"/></svg></div>
+              <p class="screen-title">Back to what matters.</p>
+              <p class="screen-note">You chose My assignment.</p>
+              <div class="phone-next"><svg class="icon" aria-hidden="true"><use href="#return"/></svg><div><span class="phone-label">Then, back to</span><strong>My assignment</strong></div></div>
+              <div class="home-bar"></div>
+            </div>
+            <div class="showcase-step"><span class="step-no" aria-hidden="true">3</span><h3>Return to what you chose</h3><p>The break ends with your next activity, not with more scrolling.</p></div>
+          </li>
+        </ol>
+        <p class="how-note">This is an illustrative demo. It doesn’t run a real timer or restrict any app.</p>
       </div>
     </section>
 
-    <section class="cta-band" aria-labelledby="home-feedback-title">
+    <section class="cta-band" aria-labelledby="cta-title">
       <div class="cta-inner wrap">
         <div>
           <p class="eyebrow">Help shape the idea.</p>
-          <h2 id="home-feedback-title">Would this fit your day?</h2>
+          <h2 id="cta-title">Would this fit your day?</h2>
           <p>Explore a planned break, then share your take. Your view helps Team S refine the concept.</p>
         </div>
         <a class="button" href="experience.html#feedback">Share your view <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -120,9 +153,27 @@
     </section>
   </main>
 
-  <footer class="site-footer wrap">
-    <p>Team S · Entrepreneurship &amp; Innovation<br>App concept in development · Version 3 (draft) · 28 November 2026</p>
-    <a href="experience.html#questions">About this concept <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="./" aria-label="Conscious Scroll home"><span class="brand-mark" aria-hidden="true"><svg><use href="#pause"/></svg></span><span>conscious<span class="brand-light">scroll</span></span></a>
+        <p>A concept for more intentional social-media breaks.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <p class="eyebrow">Explore</p>
+        <a href="#how">How it works</a>
+        <a href="experience.html#demo">The demo</a>
+        <a href="experience.html#plans">The plans</a>
+        <a href="experience.html#questions">Questions</a>
+        <a href="experience.html#feedback">Share your view</a>
+      </nav>
+      <div class="footer-about">
+        <p class="eyebrow">About</p>
+        <p>Team S, a student team testing this idea for a university entrepreneurship course. There is no app or product yet.</p>
+        <p class="footer-version">Version 3 (draft) · 28 November 2026</p>
+      </div>
+    </div>
+    <div class="wrap footer-legal">Team S · Entrepreneurship &amp; Innovation</div>
   </footer>
 </body>
 </html>

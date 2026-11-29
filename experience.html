@@ -28,10 +28,12 @@
     <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"/></symbol>
   </svg>
 
-  <header class="site-header wrap">
-    <a class="brand" href="./" aria-label="Conscious Scroll home"><span class="brand-mark" aria-hidden="true"><svg><use href="#pause"/></svg></span><span>conscious<span class="brand-light">scroll</span></span></a>
-    <nav aria-label="Main navigation"><a href="#demo">The demo</a><a href="#plans">The plans</a><a href="#questions">Questions</a></nav>
-    <a class="button small" href="./">Back to home <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <header class="site-header">
+    <div class="wrap site-header-inner">
+      <a class="brand" href="./" aria-label="Conscious Scroll home"><span class="brand-mark" aria-hidden="true"><svg><use href="#pause"/></svg></span><span>conscious<span class="brand-light">scroll</span></span></a>
+      <nav aria-label="Main navigation"><a href="#demo">The demo</a><a href="#plans">The plans</a><a href="#questions">Questions</a></nav>
+      <a class="button small" href="./">Back to home <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
   </header>
 
   <main id="main">
@@ -124,10 +126,27 @@
     </section>
   </main>
 
-  <footer class="site-footer wrap">
-    <a class="brand" href="./" aria-label="Conscious Scroll home"><span class="brand-mark" aria-hidden="true"><svg><use href="#pause"/></svg></span><span>conscious<span class="brand-light">scroll</span></span></a>
-    <p>Team S · Entrepreneurship &amp; Innovation<br>App concept in development · Version 3 (draft) · 28 November 2026</p>
-    <a href="#questions">About this concept <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="./" aria-label="Conscious Scroll home"><span class="brand-mark" aria-hidden="true"><svg><use href="#pause"/></svg></span><span>conscious<span class="brand-light">scroll</span></span></a>
+        <p>A concept for more intentional social-media breaks.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <p class="eyebrow">Explore</p>
+        <a href="./#how">How it works</a>
+        <a href="#demo">The demo</a>
+        <a href="#plans">The plans</a>
+        <a href="#questions">Questions</a>
+        <a href="#feedback">Share your view</a>
+      </nav>
+      <div class="footer-about">
+        <p class="eyebrow">About</p>
+        <p>Team S, a student team testing this idea for a university entrepreneurship course. There is no app or product yet.</p>
+        <p class="footer-version">Version 3 (draft) · 28 November 2026</p>
+      </div>
+    </div>
+    <div class="wrap footer-legal">Team S · Entrepreneurship &amp; Innovation</div>
   </footer>
 
   <dialog id="plan-dialog" aria-labelledby="plan-dialog-title">

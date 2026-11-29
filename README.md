@@ -13,7 +13,7 @@ Conscious Scroll is a concept in development. There is no app to download, and t
 
 ## How it is built
 
-Plain HTML, CSS and JavaScript. There is no framework, no build step and no third-party request (system fonts only).
+Plain HTML, CSS and JavaScript. There is no framework and no build step. The typeface, Plus Jakarta Sans (SIL Open Font License 1.1), is self-hosted in `fonts/` with its licence, so the page makes no third-party requests.
 
 - `index.html` is the home page and `experience.html` holds the demo, proposed plans and questions.
 - `css/styles.css` holds the styles. The look follows the original page (warm white, deep green, Georgia headlines, thin lines), and the design checks were informed by the MIT-licensed [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) skill, used as a guide only. No code was copied from it.

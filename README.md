@@ -16,7 +16,7 @@ Conscious Scroll is a concept in development. There is no app to download, and t
 Plain HTML, CSS and JavaScript. There is no framework, no build step and no third-party request (system fonts only).
 
 - `index.html` is the home page and `experience.html` holds the demo, proposed plans and questions.
-- `css/styles.css` holds the styles. The direction (duotone green and amber blocks, large serif type) was informed by the MIT-licensed [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) skill, used as a guide only. No code was copied from it.
+- `css/styles.css` holds the styles. The look follows the original page (warm white, deep green, Georgia headlines, thin lines), and the design checks were informed by the MIT-licensed [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) skill, used as a guide only. No code was copied from it.
 - `js/app.js` runs the session demo and the plan dialog. Nothing is sent or stored.
 - `js/config.js` holds one setting, `feedbackFormUrl`. While it is empty, the page says it cannot send answers anywhere. To turn the feedback button on, add the link to an anonymous `https` form, and make sure the text next to the button in `experience.html` stays true for that form.
 

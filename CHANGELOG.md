@@ -4,7 +4,7 @@ Record which version each interview participant saw in the validation workbook. 
 
 ## Version 3 (draft), 28 November 2026 (this repository)
 
-- Static redesign for GitHub Pages: duotone green and amber blocks, large serif type, system fonts, no third-party requests.
+- Static redesign for GitHub Pages, based on the original page: a clean white-and-green look with a warm white background, deep green, Georgia headlines with an italic green accent, a soft green panel behind the phone, thin lines and soft shadows. System fonts, no third-party requests, no amber accent.
 - Carried over from Version 2: the 18–25 audience line, the plain problem sentence, the "app concept" wording, the session demo, the proposed plans and the FAQ.
 - Changed: feedback is an optional link to an external anonymous form (off until a link is set in `js/config.js`), instead of a form stored by the site. All text is at least 12px.
 - Added: an "Under development" evidence note, a "Who we are" line, two FAQ answers (who is behind this, what happens to feedback) and link-preview tags.
